@@ -1,0 +1,20 @@
+{
+  "name": "speech-to-text-app",
+  "version": "1.0.0",
+  "description": "Speech to text conversion application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "node-record-lpcm16": "^1.0.1",
+    "@google-cloud/speech": "^5.5.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

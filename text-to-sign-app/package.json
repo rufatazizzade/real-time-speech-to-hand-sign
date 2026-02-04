@@ -1,0 +1,21 @@
+{
+  "name": "text-to-sign-app",
+  "version": "1.0.0",
+  "description": "Text to hand sign conversion application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "cors": "^2.8.5",
+    "three": "^0.155.0",
+    "@react-three/fiber": "^8.18.0",
+    "@react-three/drei": "^9.92.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

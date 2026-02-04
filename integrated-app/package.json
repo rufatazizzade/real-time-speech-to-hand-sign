@@ -1,0 +1,22 @@
+{
+  "name": "integrated-speech-sign-app",
+  "version": "1.0.0",
+  "description": "Integrated speech to text to hand sign application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "install-all": "npm install && cd ../speech-to-text-app && npm install && cd ../text-to-sign-app && npm install"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "cors": "^2.8.5",
+
+    "@google-cloud/speech": "^5.5.0",
+    "three": "^0.155.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
